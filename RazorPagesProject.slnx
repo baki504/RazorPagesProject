@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RazorPagesProject.Tests/RazorPagesProject.Tests.csproj" />
+  <Project Path="RazorPagesProject/RazorPagesProject.csproj" />
+</Solution>
